@@ -1,0 +1,16 @@
+# CoT TAK Sender - Python Dependencies
+#
+# Core script uses only Python standard library (no dependencies required)
+# Optional dependencies for enhanced functionality:
+
+# For SSL/TLS support with TAK servers (optional)
+# pyOpenSSL>=23.0.0
+
+# For JSON input parsing (optional)
+# pyjson5>=1.6.0
+
+# For YAML configuration files (optional)
+# PyYAML>=6.0
+
+# For pretty-printing XML (optional)
+# lxml>=4.9.0

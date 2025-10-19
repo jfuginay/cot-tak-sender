@@ -1,0 +1,24 @@
+{
+  "tak_server": {
+    "host": "localhost",
+    "port": 8087,
+    "protocol": "udp"
+  },
+  "default_callsign": "COT-SENDER",
+  "default_affiliation": "friendly",
+  "default_stale_minutes": 5,
+  "locations": {
+    "san_francisco": {
+      "latitude": 37.7749,
+      "longitude": -122.4194
+    },
+    "new_york": {
+      "latitude": 40.7128,
+      "longitude": -74.0060
+    },
+    "london": {
+      "latitude": 51.5074,
+      "longitude": -0.1278
+    }
+  }
+}
